@@ -1,0 +1,383 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!129 &1
+PlayerSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 24
+  productGUID: 4f786465 76657865 00000000 00000000
+  AndroidProfiler: 0
+  AndroidFilterTouchesWhenObscured: 0
+  AndroidEnableSustainedPerformanceMode: 0
+  defaultScreenOrientation: 3
+  targetDevice: 2
+  useOnDemandResources: 0
+  accelerometerFrequency: 60
+  companyName: IndieStudio
+  productName: 0xDEV
+  defaultCursor: {fileID: 0}
+  cursorHotspot: {x: 0, y: 0}
+  m_SplashScreenBackgroundColor: {r: 0.035, g: 0.035, b: 0.035, a: 1}
+  m_ShowUnitySplashScreen: 0
+  m_ShowUnitySplashLogo: 0
+  m_VirtualRealitySplashScreen: {fileID: 0}
+  m_HolographicTrackingLossScreen: {fileID: 0}
+  defaultScreenWidth: 1080
+  defaultScreenHeight: 1920
+  defaultScreenWidthWeb: 960
+  defaultScreenHeightWeb: 600
+  m_StereoRenderingPath: 0
+  m_ActiveColorSpace: 1
+  m_MTRendering: 1
+  mipStripping: 0
+  numberOfMipsStripped: 0
+  m_StackTraceTypes:
+  - 1
+  - 1
+  - 1
+  - 1
+  - 1
+  - 1
+  - 1
+  iosShowActivityIndicatorOnLoading: -1
+  androidShowActivityIndicatorOnLoading: -1
+  iosAppInBackgroundBehavior: 0
+  displayResolutionDialog: 0
+  iosAllowHTTPDownload: 1
+  allowedAutorotateToPortrait: 1
+  allowedAutorotateToPortraitUpsideDown: 0
+  allowedAutorotateToLandscapeRight: 0
+  allowedAutorotateToLandscapeLeft: 0
+  useOSAutorotation: 1
+  use32BitDisplayBuffer: 1
+  preserveFramebufferAlpha: 0
+  disableDepthAndStencilBuffers: 0
+  androidStartInFullscreen: 1
+  androidRenderOutsideSafeArea: 1
+  androidUseSwappy: 1
+  androidBlitType: 0
+  androidResizableWindow: 0
+  androidDefaultWindowWidth: 1920
+  androidDefaultWindowHeight: 1080
+  androidMinimumWindowWidth: 400
+  androidMinimumWindowHeight: 300
+  androidFullscreenMode: 1
+  defaultIsNativeResolution: 1
+  macRetinaSupport: 1
+  runInBackground: 0
+  captureSingleScreen: 0
+  muteOtherAudioSources: 0
+  Prepare IOS For Recording: 0
+  Force IOS Speakers When Recording: 0
+  deferSystemGesturesMode: 0
+  hideHomeButton: 0
+  submitAnalytics: 0
+  usePlayerLog: 1
+  bakeCollisionMeshes: 0
+  forceSingleInstance: 0
+  useFlipModelSwapchain: 1
+  resizableWindow: 0
+  useMacAppStoreValidation: 0
+  macAppStoreCategory: public.app-category.games
+  gpuSkinning: 0
+  xboxPIXTextureCapture: 0
+  xboxEnableAvatar: 0
+  xboxEnableKinect: 0
+  xboxEnableKinectAutoTracking: 0
+  xboxEnableFitness: 0
+  visibleInBackground: 1
+  allowFullscreenSwitch: 1
+  fullscreenMode: 1
+  xboxSpeechDB: 0
+  xboxEnableHeadOrientation: 0
+  xboxReverseButtons: 0
+  xboxTriggerRumblePercent: 100
+  xboxAdditionalCapabilities: 0
+  macHDRMode: 0
+  uiScale: 1
+  m_BuildTargetIcons: []
+  m_BuildTargetPlatformIcons: []
+  m_BuildTargetBatching:
+  - m_BuildTarget: Android
+    m_StaticBatching: 0
+    m_DynamicBatching: 0
+  m_BuildTargetGraphicsJobs: []
+  m_BuildTargetGraphicsJobMode: []
+  m_BuildTargetGraphicsAPIs:
+  - m_BuildTarget: AndroidPlayer
+    m_APIs: 150000000
+    m_Automatic: 0
+  m_BuildTargetVRSettings: []
+  openGLRequireES31: 0
+  openGLRequireES31AEP: 0
+  openGLRequireES32: 0
+  m_TemplateCustomTags: {}
+  mobileMTRendering:
+    Android: 1
+    iPhone: 1
+  m_BuildTargetGroupLightmapEncodingQuality: []
+  m_BuildTargetGroupHDRCubemapEncodingQuality: []
+  m_BuildTargetGroupLoadStoreControl: []
+  stackTraceTypes: 010000000100000001000000010000000100000001000000
+  iosURLSchemes: []
+  additionalIl2CppArgs:
+  scriptingDefineSymbols:
+    1: UNITY_PURCHASING
+  additionalCompilerArguments: {}
+  platformArchitecture:
+    Android: 3
+  scriptingBackend:
+    Android: 1
+  il2cppCompilerConfiguration:
+    Android: 0
+  m_ManagedStrippingLevel:
+    Android: 1
+  incrementalIl2cppBuild: {}
+  suppressCommonWarnings: 1
+  allowUnsafeCode: 0
+  useDeterministicCompilation: 1
+  useReferenceAssemblies: 1
+  enableRoslynAnalyzers: 1
+  selectedPlatform: 0
+  additionalShaderChannels: 0
+  lightmapStripping: 0
+  fogStripping: 0
+  instancingStripping: 0
+  shaderVariantLogLevel: 0
+  platfromLogLevel: 0
+  Use incremental GC: 1
+  m_Version: 13
+  m_Entries:
+  - m_BuildTarget: Android
+    m_Package: com.IndieStudio.ZeroxDEV
+    m_Version: 1.0.0
+    m_VersionCode: 1
+    m_VersionLabel:
+  - m_BuildTarget: iPhone
+    m_Package: com.IndieStudio.ZeroxDEV
+    m_Version: 1.0.0
+    m_VersionCode: 1
+    m_VersionLabel:
+  bundleVersion: 1.0
+  preloadedAssets: []
+  metroInputSource: 0
+  wsaTransparentSwapchain: 0
+  m_HolographicPauseOnTrackingLoss: 1
+  xboxOneDisableKinectGpuReservation: 1
+  xboxOneEnable7thCore: 1
+  vrSettings:
+    cardboard:
+      depthFormat: 0
+      enableTransitionView: 0
+    daydream:
+      depthFormat: 0
+      useSustainedPerformance: 0
+      enableVideoLayer: 0
+      useAsyncReprojection: 0
+      enableLandingScreen: 1
+    hololens:
+      depthFormat: 1
+      depthBufferSharingEnabled: 0
+  isWsaHolographic: 0
+  newWebPlayerGeometry: 0
+  SwitchNetworkInterfaceManagerInitializationTime: 5
+  SwitchSocketMemoryPoolSize: 6144
+  SwitchSocketAllocatorPoolSize: 128
+  SwitchSocketConcurrencyLimit: 14
+  SwitchScreenResolutionBehavior: 2
+  SwitchUseCPUProfiler: 0
+  SwitchUseGOLDLinker: 0
+  SwitchApplicationID: 0x01004b9000490000
+  SwitchNSODependencies:
+  SwitchTitleNames_0:
+  SwitchTitleNames_1:
+  SwitchTitleNames_2:
+  SwitchTitleNames_3:
+  SwitchTitleNames_4:
+  SwitchTitleNames_5:
+  SwitchTitleNames_6:
+  SwitchTitleNames_7:
+  SwitchTitleNames_8:
+  SwitchTitleNames_9:
+  SwitchTitleNames_10:
+  SwitchTitleNames_11:
+  SwitchTitleNames_12:
+  SwitchPublisherNames_0:
+  SwitchPublisherNames_1:
+  SwitchPublisherNames_2:
+  SwitchPublisherNames_3:
+  SwitchPublisherNames_4:
+  SwitchPublisherNames_5:
+  SwitchPublisherNames_6:
+  SwitchPublisherNames_7:
+  SwitchPublisherNames_8:
+  SwitchPublisherNames_9:
+  SwitchPublisherNames_10:
+  SwitchPublisherNames_11:
+  SwitchPublisherNames_12:
+  SwitchIcons_0: {fileID: 0}
+  SwitchSmallIcons_0: {fileID: 0}
+  SwitchManualHTMLPath:
+  SwitchAccessibleURLPath:
+  SwitchLegalInformationPath:
+  SwitchMainThreadStackSize: 1048576
+  SwitchPresenceGroupId:
+  SwitchLogoHandling: 0
+  SwitchReleaseVersion: 0
+  SwitchDisplayVersion: 1.0.0
+  SwitchStartupUserAccount: 0
+  SwitchTouchScreenUsage: 0
+  SwitchSupportedLanguagesMask: 65535
+  SwitchLogoType: 0
+  SwitchApplicationErrorCodeCategory:
+  SwitchUserAccountSaveDataSize: 0
+  SwitchUserAccountSaveDataJournalSize: 0
+  SwitchApplicationAttribute: 0
+  SwitchCardSpecSize: -1
+  SwitchCardSpecClock: -1
+  SwitchRatingsMask: 0
+  SwitchRatingsInt_0: 0
+  SwitchRatingsInt_1: 0
+  SwitchRatingsInt_2: 0
+  SwitchRatingsInt_3: 0
+  SwitchRatingsInt_4: 0
+  SwitchRatingsInt_5: 0
+  SwitchRatingsInt_6: 0
+  SwitchRatingsInt_7: 0
+  SwitchRatingsInt_8: 0
+  SwitchRatingsInt_9: 0
+  SwitchRatingsInt_10: 0
+  SwitchRatingsInt_11: 0
+  SwitchRatingsInt_12: 0
+  SwitchLocalCommunicationIds_0:
+  SwitchLocalCommunicationIds_1:
+  SwitchLocalCommunicationIds_2:
+  SwitchLocalCommunicationIds_3:
+  SwitchLocalCommunicationIds_4:
+  SwitchLocalCommunicationIds_5:
+  SwitchLocalCommunicationIds_6:
+  SwitchLocalCommunicationIds_7:
+  SwitchParentalControl: 0
+  SwitchAllowsScreenshot: 1
+  SwitchAllowsVideoCapturing: 1
+  SwitchAllowsRuntimeAddOnContentInstall: 0
+  SwitchDataLossConfirmation: 0
+  SwitchUserAccountLockEnabled: 0
+  SwitchSystemResourceMemory: 16777216
+  SwitchSupportedNpadStyles: 3
+  SwitchNpadCount: 8
+  SwitchSocketConfigEnabled: 0
+  SwitchTcpInitialSendBufferSize: 32
+  SwitchTcpInitialReceiveBufferSize: 64
+  SwitchTcpAutoSendBufferSizeMax: 256
+  SwitchTcpAutoReceiveBufferSizeMax: 256
+  SwitchUdpSendBufferSize: 9
+  SwitchUdpReceiveBufferSize: 42
+  SwitchSocketBufferEfficiency: 4
+  SwitchSocketInitializeEnabled: 1
+  SwitchNetworkInterfaceManagerEnabled: 1
+  SwitchPlayerConnectionEnabled: 1
+  SwitchUseLM2: 0
+  SwitchSupportedNpadCount: 8
+  ps4NPAgeRating: 12
+  ps4NPTitleSecret:
+  ps4NPTrophyPackPath:
+  ps4ParentalLevel: 11
+  ps4ContentID: ED1633-NPXX51362_00-0000000000000000
+  ps4Category: 0
+  ps4MasterVersion: 01.00
+  ps4AppVersion: 01.00
+  ps4AppType: 0
+  ps4ParamSFXPath:
+  ps4VideoOutPixelFormat: 0
+  ps4VideoOutInitialWidth: 1920
+  ps4VideoOutBaseModeInitialWidth: 1920
+  ps4VideoOutReprojectionRate: 120
+  ps4PronunciationXMLPath:
+  ps4PronunciationSIGPath:
+  ps4BackgroundImagePath:
+  ps4StartupImagePath:
+  ps4StartupImagesFolder:
+  ps4IconImagesFolder:
+  ps4SaveDataImagePath:
+  ps4SdkOverride:
+  ps4BGMPath:
+  ps4ShareFilePath:
+  ps4ShareOverlayImagePath:
+  ps4PrivacyGuardImagePath:
+  ps4ExtraSceSysFile:
+  ps4PlayTogetherPlayerCount: 0
+  ps4EnterButtonAssignment: 1
+  ps4ApplicationParam1: 0
+  ps4ApplicationParam2: 0
+  ps4ApplicationParam3: 0
+  ps4ApplicationParam4: 0
+  ps4DownloadDataSize: 0
+  ps4GarlicHeapSize: 262144
+  ps4ProGarlicHeapSize: 524288
+  playerPrefsMaxSize: 32768
+  ps4Passcode: '0000000000000000000000000000000000000000000000000000000000000000'
+  ps4pnSessions: 1
+  ps4pnPresence: 1
+  ps4pnFriends: 1
+  ps4pnGameCustomData: 1
+  playerPrefsSupport: 0
+  enableApplicationExit: 0
+  resetTempFolder: 1
+  restrictedAudioUsageRights: 0
+  ps4UseResolutionFallback: 0
+  ps4ReprojectionSupport: 0
+  ps4UseAudio3dBackend: 0
+  ps4UseLowGarlicFragmentationMode: 1
+  ps4SocialScreenEnabled: 0
+  ps4ScriptOptimizationLevel: 0
+  ps4Audio3dVirtualSpeakerCount: 14
+  ps4attribCpuUsage: 0
+  ps4PatchPkgPath:
+  ps4PatchLatestPkgPath:
+  ps4PatchChangeinfoPath:
+  ps4PatchDayOne: 0
+  ps4attribUserManagement: 0
+  ps4attribMoveSupport: 0
+  ps4attrib3DSupport: 0
+  ps4attribShareSupport: 0
+  ps4attribExclusiveVR: 0
+  ps4disableAutoHideSplash: 0
+  ps4videoRecordingFeaturesUsed: 0
+  ps4contentSearchFeaturesUsed: 0
+  ps4CompatibilityPS5: 0
+  ps4AllowPS5Detection: 0
+  ps4GPU800MHz: 1
+  ps4attribCpuUsageDefault: 0
+  ps4notificationIconsPath:
+  ps4RemotePlayKeyAssignment: -1
+  ps4RemotePlayKeyMappingDir:
+  ps4PlayTogetherGuest: 0
+  ps4EnterButtonAssignment: 1
+  ps4OtherApplicationParam:
+  ps4ZLIBVersion:
+  ps4UseReferenceDatabase: 0
+  ps4ErrorCodeCategory:
+  ps4PatchPkgPath:
+  ps4PatchLatestPkgPath:
+  ps4PatchChangeinfoPath:
+  ps4PatchDayOne: 0
+  ps4attribMoveSupport: 0
+  ps4attrib3DSupport: 0
+  ps4attribShareSupport: 0
+  ps4attribExclusiveVR: 0
+  ps4disableAutoHideSplash: 0
+  ps4videoRecordingFeaturesUsed: 0
+  ps4contentSearchFeaturesUsed: 0
+  ps4CompatibilityPS5: 0
+  ps4AllowPS5Detection: 0
+  ps4GPU800MHz: 1
+  ps4PatchPkgPath:
+  ps4PatchLatestPkgPath:
+  ps4PatchChangeinfoPath:
+  ps4notificationIconsPath:
+  ps4ParentalLevel: 11
+  ps4ContentID: ED1633-NPXX51362_00-0000000000000000
+  ps4Category: 0
+  ps4MasterVersion: 01.00
+  ps4AppVersion: 01.00
+  ps4AppType: 0
